@@ -1,6 +1,6 @@
-const CACHE = 'cq-v1';
+const CACHE = 'cq-v2';
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['/'])));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./'])));
   self.skipWaiting();
 });
 self.addEventListener('activate', e => {

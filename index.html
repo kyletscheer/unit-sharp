@@ -1367,7 +1367,7 @@
           <!-- Header: title + about button -->
           <div class="setup-header">
             <div>
-              <div class="app-title">Unit Sharp</div>
+              <h1 class="app-title" style="margin: 0">Unit Sharp</h1>
               <div class="app-sub">Mental math · Unit conversions</div>
             </div>
             <button class="about-btn" onclick="openAboutModal()" title="About">
@@ -1526,7 +1526,7 @@
             >
             ·
             <a
-              href="https://github.com/kyletscheer/conversion-game"
+              href="https://github.com/kyletscheer/unit-sharp"
               target="_blank"
               >GitHub</a
             >
@@ -3369,7 +3369,7 @@
       // PWA BOOT
       // ═══════════════════════════════════════
       if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.register("/sw.js").catch(() => {});
+        navigator.serviceWorker.register("sw.js").catch(() => {});
       }
       initSetup();
     </script>
